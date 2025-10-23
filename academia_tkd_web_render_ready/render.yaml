@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: dragones-tkd
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python app.py"
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: SECRET_KEY
+        value: dragones_secret_key
